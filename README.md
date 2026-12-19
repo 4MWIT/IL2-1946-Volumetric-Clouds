@@ -1,4 +1,4 @@
-HDR Hybrid Clouds v0.3.3 — IL-2 Sturmovik 1946 / IL2GE
+HDR Hybrid Clouds v0.3.4 — IL-2 Sturmovik 1946 / IL2GE
 ===================================================
 
 1. Extract the ZIP. Close IL-2 and JSGME, then run Setup.exe.
