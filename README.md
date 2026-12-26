@@ -1,4 +1,4 @@
-HDR Hybrid Clouds v0.3.5 — IL-2 Sturmovik 1946 / IL2GE
+Volumetric Clouds v0.3.5 — IL-2 Sturmovik 1946 / IL2GE
 ===================================================
 
 [Download v0.3.5 (ZIP)](https://github.com/4MWIT/IL2-1946-Volumetric-Clouds/releases/download/v0.3.5/HDR-Hybrid-Clouds-v0.3.5.zip) · [Release notes](https://github.com/4MWIT/IL2-1946-Volumetric-Clouds/releases/tag/v0.3.5)
